@@ -1,0 +1,13 @@
+﻿{
+    "manifest_version": 3,
+    "name": "Persona Dice",
+    "version": "0.1.0",
+    "description": "Context-aware Random Persona Generator for zeta",
+    "content_scripts": [
+        {
+            "matches": [ "https://zeta-ai.io/*" ],
+            "js": [ "content.js" ],
+            "run_at": "document_idle"
+        }
+    ]
+}
