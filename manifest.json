@@ -10,6 +10,11 @@
                 "tagExtractor.js",
                 "worldKeywords.js",
                 "worldResolver.js",
+                "data/common-data.js",
+                "data/background-data.js",
+                "data/setting-data.js",
+                "data/theme-data.js",
+                "profileGenerator.js",
                 "content.js"
             ],
             "run_at": "document_idle"

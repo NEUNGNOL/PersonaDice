@@ -20,35 +20,31 @@ Object.assign(button.style, {
     cursor: "pointer"
 });
 
-// 클릭 이벤트 등록
 button.addEventListener("click", () => {
 
-    // 1. 플롯 데이터 추출
+    // 1. 해시태그 추출
     const context = TagExtractor.getPlotContext();
 
     // 2. 세계관 분류
     const world = WorldResolver.resolve(context.tags);
 
-    // 3. 분석 결과 출력
-    console.log("[Persona Dice] Plot Context:", context);
-    console.log("[Persona Dice] World Context:", world);
+    // 3. 랜덤 프로필 생성
+    const profile = ProfileGenerator.generate(
+        world,
+        "여성",
+        {
+            mode: "fixed",
+            value: 25
+        }
+    );
 
-    // 4. 테스트용 결과 표시
+    // 4. 테스트 결과 출력
+    console.log("[Persona Dice] Plot:", context);
+    console.log("[Persona Dice] World:", world);
+    console.log("[Persona Dice] Profile:", profile);
+
     alert(
-        "감지된 해시태그:\n" +
-        context.tags.join(", ") +
-
-        "\n\n시대적 배경:\n" +
-        world.background +
-
-        "\n\n특수 세계관:\n" +
-        (world.settings.join(", ") || "없음") +
-
-        "\n\n서사적 소재:\n" +
-        (world.themes.join(", ") || "없음") +
-
-        "\n\n배경 충돌: " +
-        (world.hasConflict ? "있음" : "없음")
+        JSON.stringify(profile, null, 2)
     );
 });
 
