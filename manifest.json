@@ -8,6 +8,8 @@
             "matches": [ "https://zeta-ai.io/*" ],
             "js": [
                 "tagExtractor.js",
+                "worldKeywords.js",
+                "worldResolver.js",
                 "content.js"
             ],
             "run_at": "document_idle"
