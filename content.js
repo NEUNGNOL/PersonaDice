@@ -22,7 +22,17 @@ Object.assign(button.style, {
 
 // 클릭 이벤트 등록
 button.addEventListener("click", () => {
-    alert("Persona Dice 연결 성공!");
+
+    const context = TagExtractor.getPlotContext();
+
+    console.log("[Persona Dice] Plot Context");
+    console.log("Plot ID:", context.plotId);
+    console.log("Tags:", context.tags);
+
+    alert(
+        "감지된 해시태그:\n" +
+        context.tags.join(", ")
+    );
 });
 
 // 웹페이지에 버튼 추가
