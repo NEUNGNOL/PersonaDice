@@ -278,7 +278,9 @@ const ProfileUI = {
                 "pd-section-title",
                 context.source === "description"
                     ? "콘텐츠 기반 감지 키워드"
-                    : "감지된 플롯 해시태그"
+                    : context.source === "hashtag"
+                        ? "감지된 플롯 해시태그"
+                        : "세계관 정보 없음"
             )
         );
 
@@ -307,6 +309,18 @@ const ProfileUI = {
         }
 
         contextBox.appendChild(tags);
+
+        if (context.source === "none") {
+
+            contextBox.appendChild(
+                this.createElement(
+                    "p",
+                    "pd-caption",
+                    "세계관을 자동으로 감지하지 못했습니다. " +
+                    "원하는 세계관을 직접 선택해 주세요."
+                )
+            );
+        }
 
         if (context.source === "description") {
 
