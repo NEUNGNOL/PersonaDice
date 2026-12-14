@@ -6,6 +6,9 @@
     "content_scripts": [
         {
             "matches": [ "https://zeta-ai.io/*" ],
+            "css": [
+                "profileUI.css"
+            ],
             "js": [
                 "tagExtractor.js",
                 "worldKeywords.js",
@@ -15,6 +18,8 @@
                 "data/setting-data.js",
                 "data/theme-data.js",
                 "profileGenerator.js",
+                "profileFormatter.js",
+                "profileUI.js",
                 "content.js"
             ],
             "run_at": "document_idle"

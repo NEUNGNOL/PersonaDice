@@ -22,30 +22,20 @@ Object.assign(button.style, {
 
 button.addEventListener("click", () => {
 
-    // 1. 해시태그 추출
+    // UI가 열려 있다면 닫기
+    if (ProfileUI.panel) {
+        ProfileUI.close();
+        return;
+    }
+
+    // 1. 플롯 정보 추출
     const context = TagExtractor.getPlotContext();
 
     // 2. 세계관 분류
     const world = WorldResolver.resolve(context.tags);
 
-    // 3. 랜덤 프로필 생성
-    const profile = ProfileGenerator.generate(
-        world,
-        "여성",
-        {
-            mode: "fixed",
-            value: 25
-        }
-    );
-
-    // 4. 테스트 결과 출력
-    console.log("[Persona Dice] Plot:", context);
-    console.log("[Persona Dice] World:", world);
-    console.log("[Persona Dice] Profile:", profile);
-
-    alert(
-        JSON.stringify(profile, null, 2)
-    );
+    // 3. UI 열기
+    ProfileUI.open(context, world);
 });
 
 // 웹페이지에 버튼 추가
