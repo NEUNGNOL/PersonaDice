@@ -219,6 +219,13 @@
         margin: 4px 0;
     }
 
-        #persona-dice-panel .pd-counter.pd-over-limit {
-            color: #f87171;
-        }
+   #persona-dice-panel .pd-counter.pd-over-limit {
+       color: #f87171;
+    }
+
+    /* 세계관 수동 선택 영역 */
+    #persona-dice-panel .pd-world-options {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }

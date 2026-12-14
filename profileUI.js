@@ -35,7 +35,7 @@ const ProfileUI = {
     },
 
     // 체크박스 생성
-    createCheckbox(container, id, label) {
+    createCheckbox(container, id, label, checked = true) {
 
         const wrapper = this.createElement(
             "label", "pd-checkbox"
@@ -45,7 +45,7 @@ const ProfileUI = {
 
         checkbox.type = "checkbox";
         checkbox.value = id;
-        checkbox.checked = true;
+        checkbox.checked = checked;
 
         wrapper.append(
             checkbox,
@@ -53,6 +53,49 @@ const ProfileUI = {
         );
 
         container.appendChild(wrapper);
+
+        return checkbox;
+    },
+
+
+    // 세계관 수동 선택 그룹 생성
+    createWorldGroup(container, title, data, selectedIds, onChange) {
+
+        const group = this.createElement(
+            "section", "pd-field-group"
+        );
+
+        const heading = this.createElement(
+            "h3", "pd-section-title", title
+        );
+
+        const grid = this.createElement(
+            "div", "pd-checkbox-grid"
+        );
+
+        for (const id of Object.keys(data)) {
+
+            const checkbox = this.createCheckbox(
+                grid,
+                id,
+                ProfileFormatter.getWorldLabel(id),
+                selectedIds.includes(id)
+            );
+
+            checkbox.addEventListener("change", () => {
+
+                const selected = Array.from(
+                    grid.querySelectorAll(
+                        'input[type="checkbox"]:checked'
+                    )
+                ).map(item => item.value);
+
+                onChange(selected);
+            });
+        }
+
+        group.append(heading, grid);
+        container.appendChild(group);
     },
 
     // 항목 그룹 생성
@@ -85,6 +128,18 @@ const ProfileUI = {
 
     // 세계관별 생성 항목 구성
     renderFields(container, world) {
+
+        // 기존 체크 상태 저장
+        const previousStates = new Map(
+            Array.from(
+                container.querySelectorAll(
+                    'input[type="checkbox"]'
+                )
+            ).map(checkbox => [
+                checkbox.value,
+                checkbox.checked
+            ])
+        );
 
         container.replaceChildren();
 
@@ -149,6 +204,18 @@ const ProfileUI = {
                 Object.keys(data)
             );
         }
+
+        // 기존 생성 항목의 체크 상태 복원
+        container.querySelectorAll(
+            'input[type="checkbox"]'
+        ).forEach(checkbox => {
+
+            if (previousStates.has(checkbox.value)) {
+
+                checkbox.checked =
+                    previousStates.get(checkbox.value);
+            }
+        });
     },
 
     // UI 열기
@@ -237,10 +304,6 @@ const ProfileUI = {
 
         if (displayTags.length === 0) {
             tags.textContent = "감지된 세계관 키워드 없음";
-        }
-
-        if (context.tags.length === 0) {
-            tags.textContent = "감지된 해시태그 없음";
         }
 
         contextBox.appendChild(tags);
@@ -411,16 +474,61 @@ const ProfileUI = {
 
         status.setAttribute("role", "status");
 
-        backgroundSelect.addEventListener("change", () => {
 
-            activeWorld.background = backgroundSelect.value;
+        // 세계관 변경 시 생성 항목 갱신
+        const refreshWorld = () => {
 
             this.renderFields(fields, activeWorld);
 
             result.value = "";
             updateCounter();
-            status.textContent = "배경 설정이 변경되었습니다.";
+
+            status.textContent =
+                "세계관 설정이 변경되었습니다. 다시 생성해 주세요.";
+        };
+
+        // 시대적 배경 변경
+        backgroundSelect.addEventListener("change", () => {
+
+            activeWorld.background = backgroundSelect.value;
+
+            refreshWorld();
         });
+
+        // 세계관 수동 선택 영역
+        const worldOptions = this.createElement(
+            "div", "pd-world-options"
+        );
+
+        // 특수 세계관 선택
+        this.createWorldGroup(
+            worldOptions,
+            "특수 세계관",
+            SettingData,
+            activeWorld.settings,
+
+            selectedIds => {
+
+                activeWorld.settings = selectedIds;
+
+                refreshWorld();
+            }
+        );
+
+        // 서사적 소재 선택
+        this.createWorldGroup(
+            worldOptions,
+            "서사적 소재",
+            ThemeData,
+            activeWorld.themes,
+
+            selectedIds => {
+
+                activeWorld.themes = selectedIds;
+
+                refreshWorld();
+            }
+        );
 
         // 랜덤 생성 버튼
         const generateButton = this.createElement(
@@ -584,6 +692,7 @@ const ProfileUI = {
         body.append(
             contextBox,
             basic,
+            worldOptions, // 신규 추가
             toggleButton,
             fields,
             generateButton,
