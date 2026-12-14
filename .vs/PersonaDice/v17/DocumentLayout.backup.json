@@ -3,20 +3,40 @@
   "WorkspaceRootPath": "D:\\unity\\PersonaDice\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\worldResolver.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:worldResolver.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\content.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:content.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\worldKeywords.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:worldKeywords.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\profileUI.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:profileUI.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\DescriptionExtractor.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DescriptionExtractor.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\manifest.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:manifest.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\tagExtractor.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tagExtractor.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\profileUI.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:profileUI.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\profileUI.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:profileUI.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\profileAdapter.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:profileAdapter.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\profileFormatter.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
@@ -41,18 +61,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\data\\common-data.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:data\\common-data.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\worldKeywords.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:worldKeywords.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\worldResolver.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:worldResolver.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\PersonaDice\\tagExtractor.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tagExtractor.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     }
   ],
   "DocumentGroupContainers": [
@@ -62,7 +70,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 12,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Bookmark",
@@ -71,6 +79,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 4,
+              "Title": "DescriptionExtractor.js",
+              "DocumentMoniker": "D:\\unity\\PersonaDice\\DescriptionExtractor.js",
+              "RelativeDocumentMoniker": "DescriptionExtractor.js",
+              "ToolTip": "D:\\unity\\PersonaDice\\DescriptionExtractor.js",
+              "RelativeToolTip": "DescriptionExtractor.js",
+              "ViewState": "AgIAADEAAAAAAAAAAADwv0AAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-14T18:06:42.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "profileAdapter.js",
+              "DocumentMoniker": "D:\\unity\\PersonaDice\\profileAdapter.js",
+              "RelativeDocumentMoniker": "profileAdapter.js",
+              "ToolTip": "D:\\unity\\PersonaDice\\profileAdapter.js",
+              "RelativeToolTip": "profileAdapter.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-14T17:43:35.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "profileFormatter.js",
               "DocumentMoniker": "D:\\unity\\PersonaDice\\profileFormatter.js",
               "RelativeDocumentMoniker": "profileFormatter.js",
@@ -78,18 +112,17 @@
               "RelativeToolTip": "profileFormatter.js",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-12-14T15:09:11.427Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-14T15:09:11.427Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "profileUI.css",
               "DocumentMoniker": "D:\\unity\\PersonaDice\\profileUI.css",
               "RelativeDocumentMoniker": "profileUI.css",
               "ToolTip": "D:\\unity\\PersonaDice\\profileUI.css",
               "RelativeToolTip": "profileUI.css",
-              "ViewState": "AgIAAKoAAAAAAAAAAAAgwNMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAALQAAAAAAAAAAAA4wN8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-12-14T15:08:48.681Z",
               "EditorCaption": ""
@@ -102,14 +135,14 @@
               "RelativeDocumentMoniker": "profileUI.js",
               "ToolTip": "D:\\unity\\PersonaDice\\profileUI.js",
               "RelativeToolTip": "profileUI.js",
-              "ViewState": "AgIAAAACAAAAAAAAAAAkwCgCAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAqwAMBAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
               "WhenOpened": "2026-12-14T15:08:18.012Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 10,
               "Title": "ProfileGenerator.js",
               "DocumentMoniker": "D:\\unity\\PersonaDice\\ProfileGenerator.js",
               "RelativeDocumentMoniker": "ProfileGenerator.js",
@@ -117,12 +150,11 @@
               "RelativeToolTip": "ProfileGenerator.js",
               "ViewState": "AgIAAFkAAAAAAAAAAAAAwGoAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-12-13T18:04:12.362Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-13T18:04:12.362Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 11,
               "Title": "theme-data.js",
               "DocumentMoniker": "D:\\unity\\PersonaDice\\data\\theme-data.js",
               "RelativeDocumentMoniker": "data\\theme-data.js",
@@ -134,7 +166,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 12,
               "Title": "setting-data.js",
               "DocumentMoniker": "D:\\unity\\PersonaDice\\data\\setting-data.js",
               "RelativeDocumentMoniker": "data\\setting-data.js",
@@ -146,7 +178,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "background-data.js",
               "DocumentMoniker": "D:\\unity\\PersonaDice\\data\\background-data.js",
               "RelativeDocumentMoniker": "data\\background-data.js",
@@ -158,7 +190,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
               "Title": "common-data.js",
               "DocumentMoniker": "D:\\unity\\PersonaDice\\data\\common-data.js",
               "RelativeDocumentMoniker": "data\\common-data.js",
@@ -170,62 +202,65 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 0,
               "Title": "worldResolver.js",
               "DocumentMoniker": "D:\\unity\\PersonaDice\\worldResolver.js",
               "RelativeDocumentMoniker": "worldResolver.js",
               "ToolTip": "D:\\unity\\PersonaDice\\worldResolver.js",
               "RelativeToolTip": "worldResolver.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAQwFMAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-12-13T17:49:54.236Z"
+              "WhenOpened": "2026-12-13T17:49:54.236Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 2,
               "Title": "worldKeywords.js",
               "DocumentMoniker": "D:\\unity\\PersonaDice\\worldKeywords.js",
               "RelativeDocumentMoniker": "worldKeywords.js",
               "ToolTip": "D:\\unity\\PersonaDice\\worldKeywords.js",
               "RelativeToolTip": "worldKeywords.js",
-              "ViewState": "AgIAACIAAAAAAAAAAAA4wGIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAHcAAAAAAAAAAADwv5QAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-12-13T17:49:04.626Z"
+              "WhenOpened": "2026-12-13T17:49:04.626Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 6,
               "Title": "tagExtractor.js",
               "DocumentMoniker": "D:\\unity\\PersonaDice\\tagExtractor.js",
               "RelativeDocumentMoniker": "tagExtractor.js",
               "ToolTip": "D:\\unity\\PersonaDice\\tagExtractor.js",
               "RelativeToolTip": "tagExtractor.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAACsAAAAAAAAAAADwvyoAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-12-13T17:40:02.031Z"
+              "WhenOpened": "2026-12-13T17:40:02.031Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "content.js",
               "DocumentMoniker": "D:\\unity\\PersonaDice\\content.js",
               "RelativeDocumentMoniker": "content.js",
               "ToolTip": "D:\\unity\\PersonaDice\\content.js",
               "RelativeToolTip": "content.js",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAACgAAAAOAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
               "WhenOpened": "2026-12-13T17:18:02.739Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "manifest.json",
               "DocumentMoniker": "D:\\unity\\PersonaDice\\manifest.json",
               "RelativeDocumentMoniker": "manifest.json",
               "ToolTip": "D:\\unity\\PersonaDice\\manifest.json",
               "RelativeToolTip": "manifest.json",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-12-13T17:17:12.2Z",
               "EditorCaption": ""

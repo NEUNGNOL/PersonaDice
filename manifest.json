@@ -10,15 +10,17 @@
                 "profileUI.css"
             ],
             "js": [
-                "tagExtractor.js",
                 "worldKeywords.js",
                 "worldResolver.js",
+                "descriptionExtractor.js",
+                "tagExtractor.js",
                 "data/common-data.js",
                 "data/background-data.js",
                 "data/setting-data.js",
                 "data/theme-data.js",
                 "profileGenerator.js",
                 "profileFormatter.js",
+                "profileAdapter.js",
                 "profileUI.js",
                 "content.js"
             ],

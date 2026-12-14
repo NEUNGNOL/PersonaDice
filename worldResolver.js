@@ -12,8 +12,8 @@ const WorldResolver = {
             .toLowerCase();
     },
 
-    // 특정 분류 그룹에서 일치하는 세계관 탐색
-    matchCategory(tags, category) {
+    // 카테고리별 키워드 매칭
+    matchCategory(tags, category, source = "hashtag") {
 
         const normalizedTags = new Set(
             tags.map(tag => this.normalizeTag(tag))
@@ -23,44 +23,72 @@ const WorldResolver = {
 
         for (const [id, keywords] of Object.entries(category)) {
 
-            const matchedTags = keywords.filter(keyword =>
-                normalizedTags.has(
-                    this.normalizeTag(keyword)
-                )
-            );
+            const matchedTags = [...new Set(
+                keywords
+                    .map(keyword => this.normalizeTag(keyword))
+                    .filter(keyword => normalizedTags.has(keyword))
+            )];
 
-            if (matchedTags.length > 0) {
-
-                matches.push({
-                    id: id,
-                    score: matchedTags.length,
-                    matchedTags: matchedTags
-                });
+            if (matchedTags.length === 0) {
+                continue;
             }
+
+            let score = 0;
+
+            for (const keyword of matchedTags) {
+
+                if (source === "description") {
+
+                    score +=
+                        WorldKeywordWeights.weakKeywords[keyword]
+                        ?? WorldKeywordWeights.defaultWeight;
+
+                } else {
+
+                    score += 1;
+                }
+            }
+
+            // 콘텐츠 기반 분석에만 최소 점수 적용
+            if (
+                source === "description" &&
+                score < WorldKeywordWeights.minimumScore
+            ) {
+                continue;
+            }
+
+            matches.push({
+                id: id,
+                score: score,
+                matchedTags: matchedTags
+            });
         }
 
-        // 일치하는 키워드가 많은 순서로 정렬
+        // 일치 점수가 높은 순서로 정렬
         return matches.sort(
             (a, b) => b.score - a.score
         );
     },
 
     // 전체 세계관 분류
-    resolve(tags = []) {
+    resolve(tags = [], source = "hashtag") {
 
         const backgrounds = this.matchCategory(
             tags,
-            WorldKeywords.backgrounds
+            WorldKeywords.backgrounds,
+            source
         );
 
         const settings = this.matchCategory(
             tags,
-            WorldKeywords.settings
+            WorldKeywords.settings,
+            source
         );
 
         const themes = this.matchCategory(
             tags,
-            WorldKeywords.themes
+            WorldKeywords.themes,
+            source
         );
 
         const hasConflict = backgrounds.length > 1;

@@ -209,7 +209,9 @@ const ProfileUI = {
             this.createElement(
                 "h3",
                 "pd-section-title",
-                "감지된 플롯 해시태그"
+                context.source === "description"
+                    ? "콘텐츠 기반 감지 키워드"
+                    : "감지된 플롯 해시태그"
             )
         );
 
@@ -217,15 +219,24 @@ const ProfileUI = {
             "div", "pd-tags"
         );
 
-        for (const tag of context.tags) {
+        const displayTags = context.resolvedTags;
+
+        for (const tag of displayTags) {
 
             tags.appendChild(
                 this.createElement(
                     "span",
                     "pd-tag",
-                    `#${tag}`
+
+                    context.source === "hashtag"
+                        ? `#${tag}`
+                        : tag
                 )
             );
+        }
+
+        if (displayTags.length === 0) {
+            tags.textContent = "감지된 세계관 키워드 없음";
         }
 
         if (context.tags.length === 0) {
@@ -233,6 +244,17 @@ const ProfileUI = {
         }
 
         contextBox.appendChild(tags);
+
+        if (context.source === "description") {
+
+            contextBox.appendChild(
+                this.createElement(
+                    "p",
+                    "pd-caption",
+                    "해시태그가 없어 플롯 소개 및 캐릭터 설정을 기반으로 세계관을 추론했습니다."
+                )
+            );
+        }
 
         const detectedWorlds = [
             activeWorld.background,
@@ -396,6 +418,7 @@ const ProfileUI = {
             this.renderFields(fields, activeWorld);
 
             result.value = "";
+            updateCounter();
             status.textContent = "배경 설정이 변경되었습니다.";
         });
 
@@ -470,6 +493,8 @@ const ProfileUI = {
                     selectedFields
                 );
 
+                updateCounter();
+
                 status.textContent = "프로필 생성 완료!";
 
                 generateButton.textContent =
@@ -482,6 +507,26 @@ const ProfileUI = {
                 console.error("[Persona Dice]", error);
             }
         });
+
+        // 글자 수 카운터
+        const counter = this.createElement(
+            "p", "pd-counter", "0 / 1000"
+        );
+
+        const updateCounter = () => {
+
+            const length = result.value.length;
+
+            counter.textContent = `${length} / 1000`;
+
+            counter.classList.toggle(
+                "pd-over-limit",
+                length > 1000
+            );
+        };
+
+        // 사용자가 직접 수정할 경우
+        result.addEventListener("input", updateCounter);
 
         // 복사 버튼
         const copyButton = this.createElement(
@@ -518,6 +563,24 @@ const ProfileUI = {
             }
         });
 
+        // 제타 프로필 적용 버튼
+        const applyButton = this.createElement(
+            "button",
+            "pd-primary",
+            "제타 프로필에 적용"
+        );
+
+        applyButton.type = "button";
+
+        applyButton.addEventListener("click", () => {
+
+            const response = ProfileAdapter.applyProfile(
+                result.value
+            );
+
+            status.textContent = response.message;
+        });
+
         body.append(
             contextBox,
             basic,
@@ -530,6 +593,8 @@ const ProfileUI = {
             ),
 
             result,
+            counter,
+            applyButton,
             copyButton,
             status
         );

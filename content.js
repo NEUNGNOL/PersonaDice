@@ -32,7 +32,10 @@ button.addEventListener("click", () => {
     const context = TagExtractor.getPlotContext();
 
     // 2. 세계관 분류
-    const world = WorldResolver.resolve(context.tags);
+    const world = WorldResolver.resolve(context.resolvedTags, context.source);
+
+    console.log("[Persona Dice] Context:", context);
+    console.log("[Persona Dice] World:", world);
 
     // 3. UI 열기
     ProfileUI.open(context, world);

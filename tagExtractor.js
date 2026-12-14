@@ -35,9 +35,40 @@
 
     // 플롯 정보 반환
     getPlotContext() {
+
+        const plotId = this.getPlotId();
+
+        // 기존 해시태그 추출
+        const tags = plotId
+            ? this.extractTags()
+            : [];
+
+        // 해시태그가 없을 경우 소개문 분석
+        const keywords = tags.length === 0 && plotId
+            ? DescriptionExtractor.extractKeywords()
+            : [];
+
+        // 데이터 출처 구분
+        let source = "none";
+
+        if (tags.length > 0) {
+            source = "hashtag";
+        }
+        else if (keywords.length > 0) {
+            source = "description";
+        }
+
         return {
-            plotId: this.getPlotId(),
-            tags: this.extractTags()
+            plotId: plotId,
+            tags: tags,
+            keywords: keywords,
+
+            // 실제 세계관 분석에 사용되는 데이터
+            resolvedTags: tags.length > 0
+                ? tags
+                : keywords,
+
+            source: source
         };
     }
 };
